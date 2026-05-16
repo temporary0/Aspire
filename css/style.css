@@ -1,0 +1,62 @@
+/* Universal Selector */
+
+*{
+    color:black;
+    background-color:white;
+}
+
+/* Element Selector */
+
+body{
+    background-color:lightgray;
+}
+
+/* Class Selector */
+
+.banner{
+    background-color:orange;
+    color:white;
+}
+
+/* ID Selector */
+
+#aboutSection{
+    background-color:lightblue;
+    color:black;
+}
+
+/* Group Selector */
+
+h1,p{
+    color:darkred;
+}
+
+/* Hover Selector */
+
+a:hover{
+    color:white;
+    background-color:black;
+}
+
+nav{
+    background-color:yellow;
+}
+
+a{
+    color:blue;
+    background-color:white;
+}
+
+table{
+    background-color:white;
+}
+
+button{
+    color:white;
+    background-color:green;
+}
+
+footer{
+    background-color:black;
+    color:white;
+}
